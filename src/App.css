@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Fullscreen background */
+.login-page {
+  width: 100vw;
+  height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(10, 10, 30, 0.6), rgba(10, 10, 30, 0.6)),
+    url("./assets/shopease-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Glassmorphism card */
+.login-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  padding: 42px;
+  width: 380px;
+  border-radius: 22px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+
+  animation: cardPop 0.8s ease;
+}
+
+@keyframes cardPop {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Text */
+.title {
+  font-size: 30px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.4);
+  outline: none;
+  font-size: 16px;
+
+  background: rgba(255,255,255,0.15);
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.login-card input::placeholder {
+  color: #e5e7eb;
+}
+
+.login-card input:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 4px rgba(96,165,250,0.3);
+  background: rgba(255,255,255,0.2);
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  box-shadow: 0 10px 30px rgba(37,99,235,0.5);
+}
+
+.login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 40px rgba(37,99,235,0.7);
+}
+
+.login-card button:active {
+  transform: scale(0.97);
+}
+
+/* Error */
+.error {
+  color: #fecaca;
+  margin-bottom: 10px;
+}
+
+/* Register text */
+.register-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.register-text span {
+  color: #93c5fd;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}
